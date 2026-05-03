@@ -11,7 +11,9 @@ import {
   BarChart3,
   Shield,
   RefreshCw,
-  CreditCard
+  CreditCard,
+  Bot,
+  Plus
 } from "lucide-react";
 
 const navItems = [
@@ -20,6 +22,8 @@ const navItems = [
   { name: "Employees", href: "/employees", icon: Users },
   { name: "Sales & Leads", href: "/orders", icon: ShoppingCart },
   { name: "Analytics", href: "/analytics", icon: BarChart3 },
+  { name: "Automation", href: "/automation", icon: Bot },
+  { name: "Post Composer", href: "/post-composer", icon: Plus },
   { name: "Migration", href: "/migration", icon: RefreshCw },
   { name: "Subscription", href: "/pricing", icon: CreditCard },
   { name: "Settings", href: "/settings", icon: Settings },
