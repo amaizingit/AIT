@@ -9,15 +9,19 @@ import {
   Settings, 
   ShoppingCart,
   BarChart3,
-  Shield
+  Shield,
+  RefreshCw,
+  CreditCard
 } from "lucide-react";
 
 const navItems = [
   { name: "Home", href: "/", icon: Home },
   { name: "Inbox", href: "/messages", icon: MessageSquare },
   { name: "Employees", href: "/employees", icon: Users },
-  { name: "Orders", href: "/orders", icon: ShoppingCart },
+  { name: "Sales & Leads", href: "/orders", icon: ShoppingCart },
   { name: "Analytics", href: "/analytics", icon: BarChart3 },
+  { name: "Migration", href: "/migration", icon: RefreshCw },
+  { name: "Subscription", href: "/pricing", icon: CreditCard },
   { name: "Settings", href: "/settings", icon: Settings },
 ];
 
